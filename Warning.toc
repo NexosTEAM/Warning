@@ -1,0 +1,10 @@
+## Interface: 16001, 16002, 120107, 11509, 20506, 38002, 50504
+## Title: Warning
+## Author: NexosTEAM
+## Version: 1.0.0
+## Notes: Private voice and screen alerts for combat, targeting, dangerous attackers, and ground hazards.
+## SavedVariables: WarningDB, WarningSettings
+
+WarningWatch.lua
+WarningBattleground.lua
+Warning.lua
